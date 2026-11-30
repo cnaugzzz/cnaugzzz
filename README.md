@@ -1,4 +1,4 @@
-# Colin Naugle
+# Colin Michael
 
 I design and direct multi-agent research systems, with a focus on mathematical discovery and reproducible formal proofs. My work combines problem selection, agent coordination, review and verification.
 
