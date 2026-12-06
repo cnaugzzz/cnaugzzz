@@ -1,12 +1,10 @@
 # Colin Michael
 
-I build model-agnostic orchestration software for teams of AI agents. It decomposes a goal into tasks, routes each task to a model suited to the work, and checks the result against explicit acceptance criteria. The system adapts as it runs, allocating more compute to decisions that shape downstream work and revising the plan when a strategy stalls.
-
-I’m developing autonomous products on this foundation. I’m designing a closed evaluation loop in which a product identifies a recurring failure, proposes a fix, and benchmarks the candidate against its current version on held-out cases. It keeps a change only when the comparison shows a measurable improvement.
+I build model-agnostic orchestration software for teams of AI agents. My focus is designing efficient systems that can pursue a defined objective and adapt as the problem changes. I’m applying that work to products designed to operate autonomously and improve their own performance over time.
 
 ## Agentic systems research
 
-Formal proof was my first benchmark for multi-agent problem solving because the success criterion is machine-checkable. Anyone can rerun Lean to verify that a proof establishes the stated theorem. For the order-14 determinant result, that means checking both that the upper bound holds for every matrix in the class and that a matrix attains it.
+Formal proof was an early benchmark for my work in agent orchestration. It gave me a way to test multi-agent systems on difficult problems with results anyone can independently verify.
 
 | Result | What the proof establishes | Contribution status |
 | --- | --- | --- |
