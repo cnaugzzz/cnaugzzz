@@ -1,10 +1,10 @@
 # Colin Michael
 
-I build model-agnostic orchestration software for teams of AI agents. My focus is designing efficient systems that can pursue a defined objective and adapt as the problem changes. I’m applying that work to products designed to operate autonomously and improve their own performance over time.
+My research focuses on building efficient, autonomous multi-agent systems that can learn from experience, adapt to new challenges, and expand their own capabilities over time. I’m particularly interested in developing systems that become increasingly capable and independent through the work they perform, with minimal human intervention.
 
 ## Agentic systems research
 
-Formal proof was an early benchmark for my work in agent orchestration. It gave me a way to test multi-agent systems on difficult problems with results anyone can independently verify.
+I began with formal mathematics as a way to evaluate the capabilities of my system against difficult problems with objectively verifiable results. I’m now extending this research into practical scientific applications, exploring how autonomous multi-agent systems can contribute to research, discovery, and software development.
 
 | Result | What the proof establishes | Contribution status |
 | --- | --- | --- |
