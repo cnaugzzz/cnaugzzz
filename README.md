@@ -6,6 +6,12 @@ My research focuses on building efficient, autonomous multi-agent systems that c
 
 I began with formal mathematics as a way to evaluate the capabilities of my system against difficult problems with objectively verifiable results. I’m now extending this research into practical scientific applications, exploring how autonomous multi-agent systems can contribute to research, discovery, and software development.
 
+### Scientific software
+
+**[Cell Link Review](https://github.com/cnaugzzz/cell-link-review-preview)** is a research prototype for proofreading automatic cell tracking in time-lapse microscopy. It shows the links a tracker was least sure of first, records each decision and fix, and writes the corrected tracks back to Fiji as a TrackMate session. Acceptance checks on the release confirmed that decisions persist, the corrections export, and Fiji/TrackMate reads back every detection and link. [Interactive demo](https://cnaugzzz.github.io/cell-link-review-preview/) · [Walkthrough](https://cnaugzzz.github.io/cell-link-review-preview/#walkthrough) · [Download](https://github.com/cnaugzzz/cell-link-review-preview/releases/tag/v0.1.0-rc2)
+
+### Formal mathematics
+
 | Result | What the proof establishes | Contribution status |
 | --- | --- | --- |
 | [Order-14 maximal determinant](https://github.com/cnaugzzz/det14-maximal-determinant) | A matching upper bound for 14 × 14 matrices over the cube roots of unity gives max \|det M\|² = 223 · 2²⁴ · 3¹³. | Paper and Lean proof public. External peer review pending. |
