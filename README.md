@@ -1,4 +1,4 @@
-# Colin Michael
+# Colin Naugle
 
 My research focuses on building efficient, autonomous multi-agent systems that can learn from experience, adapt to new challenges, and expand their own capabilities over time. I’m particularly interested in developing systems that become increasingly capable and independent through the work they perform, with minimal human intervention.
 
