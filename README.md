@@ -8,7 +8,7 @@ I began with formal mathematics as a way to evaluate the capabilities of my syst
 
 ### Scientific software
 
-**[Cell Link Review](https://github.com/cnaugzzz/cell-link-review-preview)** is a customizable research tool developed to support cell biology, cancer research, developmental biology, and drug discovery laboratories that rely on automated cell tracking in time-lapse microscopy.
+**[Cell Link Review](https://cnaugzzz.github.io/celllinkreview/)** is a customizable research tool developed to support cell biology, cancer research, developmental biology, and drug discovery laboratories that rely on automated cell tracking in time-lapse microscopy.
 
 The software aims to improve research efficiency and data reliability by identifying and prioritizing potential tracking errors, allowing researchers to focus on problematic regions rather than manually reviewing entire datasets. Corrections can be exported directly into existing Fiji/TrackMate workflows.
 
@@ -16,7 +16,7 @@ The system is designed for continuous improvement and can be adapted to the spec
 
 Release testing has verified the persistence of review decisions, successful correction exports, and compatibility with Fiji/TrackMate.
 
-[Interactive demo](https://cnaugzzz.github.io/cell-link-review-preview/) · [Walkthrough](https://cnaugzzz.github.io/cell-link-review-preview/#walkthrough) · [Download](https://github.com/cnaugzzz/cell-link-review-preview/releases/tag/v0.1.0-rc2)
+[Interactive demo](https://cnaugzzz.github.io/celllinkreview/#demo) · [Walkthrough](https://cnaugzzz.github.io/celllinkreview/#walkthrough) · [Request evaluation access](https://cnaugzzz.github.io/celllinkreview/#access)
 
 ### Formal mathematics
 
